@@ -55,7 +55,7 @@ SRC = {
               "https://newsday.tw/news/471795"),
  "yam": ("蕃新聞（桃園電子報）：陶藝結合客家文化！張峻瑜師生展即起桃市圖新屋分館亮相（2024/11/17）",
          "https://n.yam.com/Article/20241117702898"),
- "subsidyking": ("補助王：教育部補助辦理高齡自主學習團體實施計畫", "https://www.subsidyking.tw/"),
+ "subsidyking": ("補助王：教育部補助辦理高齡自主學習團體實施計畫", "https://www.subsidyking.tw/p/900009.html"),
 }
 
 CASES = [
@@ -403,7 +403,7 @@ page = f'''<!DOCTYPE html>
 <li>16 週活動中，得安排 1 至 2 週貢獻服務活動，例如公益活動、社區關懷或成果展演。</li>
 </ul>
 <p class="small">出處：{src_link("plan116")}；{src_link("intro")}</p>
-<p>補助王也整理了這項補助的申請指南：<a href="https://www.subsidyking.tw/" target="_blank" rel="noopener">補助王首頁</a>。</p>
+<p>補助王也整理了這項補助的申請指南：<a href="https://www.subsidyking.tw/p/900009.html" target="_blank" rel="noopener">補助王申請指南</a>。</p>
 </section>
 
 <section id="cases" aria-labelledby="h-cases">
