@@ -15,7 +15,7 @@ for p in glob.glob(os.path.join(d, "**", "*"), recursive=True):
         errs.append(f"{p}: script 結尾被跳脫")
 idx = open(os.path.join(d, "index.html"), encoding="utf-8").read()
 if "G-7374EDFKBH" not in idx: errs.append("缺少 GA4")
-if "仁禾資訊管理<br>tommyliu2009@gmail.com<br>Line 帳號: tommyliu2009" not in idx: errs.append("缺少三行廣告")
+if '仁禾資訊管理<br><a href="mailto:tommyliu2009@gmail.com">tommyliu2009@gmail.com</a><br>Line 帳號: tommyliu2009' not in idx: errs.append("缺少三行廣告")
 if "維護：仁禾資訊管理" not in idx: errs.append("缺少維護署名")
 if open(os.path.join(d, "CNAME")).read().strip() != "web33.subsidyking.tw": errs.append("CNAME 錯誤")
 if errs:
